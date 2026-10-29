@@ -74,3 +74,40 @@ Par exemple, les configurations correspondant aux adresses suivantes ne sont pas
 
 ```text
 file:///chemin/vers/index.html
+https://ostefnn.github.io/cockpit-steffpoint/
+```
+
+Utilisez l’export et l’import pour passer de l’une à l’autre.
+
+---
+
+## Partager un bloc plutôt que tout le cockpit
+
+Pour transmettre quelques liens à un collègue, inutile d’envoyer un export complet : utilisez **Partager…** dans le menu ⋯ d’un bloc. Voir [[Partage et abonnements]].
+
+Les blocs abonnés sont inclus dans l’export avec leur adresse source. Après un import, ils continuent de suivre leur source.
+
+---
+
+## Précautions
+
+Effectuez un export avant :
+
+- de vider les données du navigateur ;
+- de changer de navigateur ou d’ordinateur ;
+- de réinitialiser le profil ;
+- de passer entre la version locale et la version en ligne.
+
+À l’import, les liens dont l’adresse n’est pas en `http`, `https`, `file`, `mailto` ou `ftp` (par exemple `javascript:`) sont écartés.
+
+Ne publiez jamais un export personnel dans un dépôt public.
+
+---
+
+## Navigation
+
+- [[Accueil|Home]]
+- [[Prise en main]]
+- [[Partage et abonnements]]
+- [[Données et confidentialité]]
+- [[FAQ]]

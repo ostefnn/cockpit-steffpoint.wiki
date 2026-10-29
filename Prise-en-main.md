@@ -40,9 +40,15 @@ Voir [[Tenants]].
 
 Ajoutez, si nécessaire, une adresse DEV et une adresse TEST à vos favoris. L’adresse principale correspond à PROD.
 
-Voir [[Environnements DEV, TEST et PROD]].
+Voir [[Environnements DEV, TEST et PROD|Environnements]].
 
-## 8. Effectuer une sauvegarde
+## 8. Découvrir la palette
+
+Appuyez sur `Commande + K` pour ouvrir un favori ou lancer une action au clavier.
+
+Voir [[Palette de commandes]].
+
+## 9. Effectuer une sauvegarde
 
 Une fois la configuration terminée, exportez-la dans un fichier JSON et conservez ce fichier dans un emplacement sécurisé.
 

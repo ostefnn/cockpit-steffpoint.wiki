@@ -15,11 +15,14 @@ Elle permet d’organiser ses favoris par espaces, de travailler avec plusieurs 
 5. [[Tenants]]
 6. [[Environnements DEV, TEST et PROD|Environnements]]
 7. [[Recherche]]
-8. [[Personnalisation]]
-9. [[Sauvegarde et restauration]]
-10. [[Raccourcis clavier]]
-11. [[Données et confidentialité]]
-12. [[FAQ]]
+8. [[Palette de commandes]]
+9. [[Partage et abonnements]]
+10. [[Personnalisation]]
+11. [[Sauvegarde et restauration]]
+12. [[Raccourcis clavier]]
+13. [[Données et confidentialité]]
+14. [[FAQ]]
+15. [[Développement]]
 
 ---
 
@@ -33,7 +36,7 @@ Organisez vos liens par catégories et choisissez une présentation sous forme d
 
 ### Espaces
 
-Les espaces permettent de séparer plusieurs contextes d’utilisation, par exemple professionnel, personnel, laboratoire ou démonstration. Chaque espace peut contenir ses propres blocs et favoris.
+Les espaces permettent de séparer plusieurs contextes d’utilisation, par exemple professionnel, personnel, laboratoire ou démonstration. Chaque espace peut contenir ses propres blocs et favoris, et le cockpit peut changer d’espace tout seul le week-end ou en dehors de vos heures de travail.
 
 [[En savoir plus sur les espaces|Espaces]]
 
@@ -47,13 +50,25 @@ Cockpit SteffPoint permet de gérer plusieurs tenants et d’adapter automatique
 
 Un même favori peut disposer d’adresses différentes pour les environnements DEV, TEST et PROD. Un indicateur visuel permet d’identifier l’environnement actif.
 
-[[En savoir plus sur les environnements|Environnements DEV, TEST et PROD]]
+[[En savoir plus sur les environnements|Environnements]]
 
 ### Recherche
 
 La barre de recherche filtre les favoris pendant la saisie. Si aucun favori ne correspond, la recherche peut être envoyée vers Bing, Google, DuckDuckGo ou Ecosia.
 
 [[En savoir plus sur la recherche|Recherche]]
+
+### Palette de commandes
+
+`Commande + K` ouvre une palette qui trouve vos favoris et des actions (changer d’espace, de tenant, de thème, créer un bloc…), même avec une saisie approximative. `@tenant` et `!test` ouvrent un lien dans un autre contexte sans changer celui de la page.
+
+[[En savoir plus sur la palette|Palette de commandes]]
+
+### Partage et abonnements
+
+Un bloc se partage par un simple lien, sans serveur. Pour une équipe, un bloc publié une fois peut être suivi par tous : chacun s’y abonne et reçoit les mises à jour.
+
+[[En savoir plus sur le partage et les abonnements|Partage et abonnements]]
 
 ### Personnalisation
 
@@ -91,6 +106,7 @@ Ouvrez ensuite le fichier `index.html` dans votre navigateur.
 
 | Touche | Action |
 |---|---|
+| `Commande + K` | Palette de commandes |
 | `/` | Rechercher |
 | `↑` et `↓` | Naviguer dans les résultats |
 | `Entrée` | Ouvrir le résultat sélectionné |
@@ -107,7 +123,7 @@ Ouvrez ensuite le fichier `index.html` dans votre navigateur.
 
 ## Données et confidentialité
 
-Les préférences et favoris sont enregistrés dans le stockage local du navigateur avec `localStorage`. Ils ne sont pas automatiquement synchronisés entre plusieurs appareils, navigateurs ou adresses.
+Les préférences et favoris sont enregistrés dans le stockage local du navigateur avec `localStorage`. Ils ne sont pas automatiquement synchronisés entre plusieurs appareils, navigateurs ou adresses. Les adresses internes ne sont jamais envoyées au service de favicons de Google.
 
 [[En savoir plus sur les données et la confidentialité|Données et confidentialité]]
 

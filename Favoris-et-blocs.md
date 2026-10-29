@@ -102,9 +102,33 @@ Les favoris supplémentaires deviennent accessibles avec l’action **Afficher p
 
 ## Icônes et initiales
 
-Les favoris peuvent utiliser des favicons externes.
+Le favicon d’un favori est d’abord demandé au site lui-même, ce qui fonctionne aussi pour les sites internes, puis au service de favicons de Google pour les sites publics.
 
-Si vous ne souhaitez pas appeler le service de favicons, vous pouvez choisir l’affichage des initiales dans les réglages.
+Les adresses internes ne sont **jamais** envoyées à Google : noms sans point (`intranet`), domaines `.local`, `.corp`, `.lan`, `.internal`, et adresses IP privées. Si le site ne fournit pas d’icône, ses initiales sont affichées.
+
+Si vous ne souhaitez appeler aucun service de favicons, choisissez l’affichage des initiales dans les réglages. Une icône personnalisée peut aussi être indiquée pour chaque favori.
+
+---
+
+## Partager un bloc
+
+Le menu **⋯** d’un bloc propose **Partager…** : un lien à envoyer, ou un fichier auquel une équipe peut s’abonner. Un bloc abonné porte le badge **Abonné** et reste en lecture seule.
+
+Voir [[Partage et abonnements]].
+
+---
+
+## Faire le ménage
+
+**Réglages → Favoris → Faire le ménage…** (ou `ménage` dans la [[Palette de commandes]]) recense :
+
+- les **liens en double**, avec la même adresse dans plusieurs blocs ;
+- les **blocs vides** ;
+- les **liens jamais ouverts** depuis deux mois, ou plus ouverts depuis six mois.
+
+Le suivi des ouvertures se fait uniquement dans ce navigateur. Il a démarré avec la version du cockpit qui a introduit le ménage : la liste des liens inutilisés apparaît deux mois plus tard.
+
+Chaque suppression peut être annulée depuis la notification. Les blocs abonnés ne sont pas concernés.
 
 ---
 
@@ -117,7 +141,8 @@ Pour conserver une page lisible :
 - évitez les blocs trop volumineux ;
 - utilisez **Afficher plus** pour les liens secondaires ;
 - placez les liens les plus utilisés au début ;
-- utilisez les espaces pour séparer les contextes.
+- utilisez les espaces pour séparer les contextes ;
+- faites régulièrement le ménage.
 
 ---
 
@@ -128,3 +153,4 @@ Pour conserver une page lisible :
 - [[Espaces]]
 - [[Tenants]]
 - [[Environnements DEV, TEST et PROD|Environnements]]
+- [[Partage et abonnements]]

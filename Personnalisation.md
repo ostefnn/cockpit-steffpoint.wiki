@@ -26,9 +26,13 @@ Vous pouvez ajuster le flou, la luminosité et le voile afin de conserver une bo
 
 Les favoris peuvent être affichés sous forme de liste ou de grille. Les blocs peuvent être repliés et utiliser la fonction **Afficher plus**.
 
+## Espaces automatiques
+
+Le cockpit peut choisir l’espace selon le jour et l’heure : semaine ou week-end, et heures de travail. Voir [[Espaces]].
+
 ## Favicons et initiales
 
-Pour éviter l’utilisation du service externe de favicons, sélectionnez :
+Les adresses internes ne sont jamais envoyées au service de favicons de Google. Pour n’utiliser aucun service externe de favicons, sélectionnez :
 
 **Réglages → Favoris → Icônes → Initiales**
 

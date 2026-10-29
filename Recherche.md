@@ -20,6 +20,10 @@ Utilisez `/` pour placer le curseur dans la recherche. La liste des favoris est 
 
 Si aucun favori ne correspond, la recherche peut être envoyée vers Bing, Google, DuckDuckGo ou Ecosia. `Maj + Entrée` lance directement une recherche sur le Web.
 
+## Palette de commandes
+
+Pour lancer une action, ouvrir un lien dans un autre tenant ou environnement, ou chercher avec une saisie approximative, utilisez `Commande + K`. Voir [[Palette de commandes]].
+
 ## Conseils de nommage
 
 - Utilisez des noms courts et explicites.
@@ -40,4 +44,5 @@ Documentation SPFx
 - [[Accueil|Home]]
 - [[Favoris et blocs]]
 - [[Prise en main]]
+- [[Palette de commandes]]
 - [[Raccourcis clavier]]

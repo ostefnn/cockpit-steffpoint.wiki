@@ -26,6 +26,14 @@ Le lien ouvert dépend de l’environnement actif.
 
 Sélectionnez l’environnement depuis l’interface ou utilisez la touche `V`.
 
+### Ouvrir un lien dans un autre environnement
+
+Dans la [[Palette de commandes]], `!dev`, `!test` ou `!prod` ouvre un lien dans cet environnement **sans changer** celui de la page :
+
+```text
+console !test
+```
+
 ## Identification visuelle
 
 En DEV ou TEST, un liseré apparaît autour de la capsule et le titre de l’onglet est précédé de `[DEV]` ou `[TEST]`.
@@ -50,5 +58,6 @@ https://dev.{tenant}.example.com
 - [[Accueil|Home]]
 - [[Favoris et blocs]]
 - [[Tenants]]
+- [[Palette de commandes]]
 - [[Raccourcis clavier]]
 - [[FAQ]]

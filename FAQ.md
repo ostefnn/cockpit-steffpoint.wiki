@@ -104,6 +104,40 @@ Lorsqu’un environnement DEV ou TEST est sélectionné :
 
 ---
 
+## Comment ouvrir un favori ou une action au clavier ?
+
+Appuyez sur `Commande + K` (`Ctrl + K` sur Windows) pour ouvrir la palette de commandes.
+
+Consultez la page [[Palette de commandes]].
+
+---
+
+## Comment partager des favoris avec un collègue ?
+
+Ouvrez le menu **⋯** du bloc, puis **Partager…**, et envoyez le lien. Pour une équipe, publiez le fichier d’abonnement.
+
+Consultez la page [[Partage et abonnements]].
+
+---
+
+## L’abonnement à mon fichier échoue
+
+L’adresse doit être publique et autoriser la lecture depuis une autre page (CORS). GitHub Pages et le bouton **Raw** d’un Gist conviennent ; SharePoint, OneDrive et les pages qui demandent une connexion ne conviennent pas.
+
+---
+
+## Un bloc affiche « Hors ligne »
+
+Sa source n’a pas répondu lors de la dernière mise à jour. Le contenu précédent est conservé. Menu **⋯ → Actualiser** relance la mise à jour.
+
+---
+
+## Pourquoi un site interne affiche-t-il des initiales ?
+
+Le site ne fournit pas d’icône à l’adresse habituelle, et les adresses internes ne sont jamais envoyées au service de favicons de Google. Indiquez une icône personnalisée dans le favori si vous le souhaitez.
+
+---
+
 ## Comment désactiver les favicons externes ?
 
 Ouvrez les réglages et sélectionnez :
@@ -136,7 +170,7 @@ Consultez la page [[Installation]].
 
 Oui.
 
-Le projet est distribué sous licence MIT. Consultez le fichier de licence du dépôt pour connaître les conditions applicables.
+Le projet est distribué sous licence MIT. Consultez le fichier de licence du dépôt pour connaître les conditions applicables, et la page [[Développement]] pour la structure du code et les tests.
 
 ---
 

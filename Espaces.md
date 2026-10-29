@@ -45,6 +45,23 @@ Cockpit SteffPoint peut basculer automatiquement vers l’espace personnel penda
 
 Cette option permet d’afficher directement les favoris personnels sans modifier manuellement l’espace actif.
 
+Les espaces utilisés en semaine et le week-end se choisissent dans **Réglages → Espaces**.
+
+---
+
+## Heures de travail
+
+En complément, vous pouvez limiter l’espace de semaine à vos heures de travail :
+
+1. Ouvrez **Réglages → Espaces**.
+2. Activez **Heures de travail**.
+3. Indiquez les heures de début et de fin, par exemple de `08:00` à `18:00`.
+4. Choisissez l’espace à afficher **en dehors des heures**, par exemple Personnel.
+
+Une plage qui passe minuit (par exemple de `22:00` à `06:00`) est prise en compte.
+
+Si la page reste ouverte, elle change d’espace toute seule à l’heure prévue. Un espace choisi à la main reste affiché jusqu’au prochain changement prévu.
+
 ---
 
 ## Organisation recommandée
